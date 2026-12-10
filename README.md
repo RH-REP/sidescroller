@@ -23,6 +23,14 @@
 - `update.command`: このフォルダ（clone）に最新を取り込む（`git pull --ff-only`）。
 - データ: クリアした面と中間セーブ（1つ）はブラウザの localStorage（`sidescroll10_progress`）に残る。中間セーブは、その面をクリアするか「やり直し」で消える。ファイルには何も書かない。記録（`log/`）も作らない。
 
+## Windows で使う
+
+- 要るもの: Chrome か Edge だけ。テストを回すときは Node と Python 3。
+- 起動: `start.bat` をダブルクリック（`index.html` を既定のブラウザで開く）。同じフォルダに `update.bat` があれば、開く前に取り込む。
+- データ: Mac と同じでブラウザの localStorage。Mac とは共有されない。
+- テスト: `sh extract.sh` の代わりに `cd tests` してから `py -3 extract.py`。あとは `node ui.js` などそのまま。
+- Windows で使えない機能: なし。
+
 ## テスト
 
 Node で、描画を空にしてゲームを動かす（ブラウザ不要）。
